@@ -1,0 +1,96 @@
+nohup: ignoring input
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8502
+
+gio: http://127.0.0.1:8502: Operation not supported
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+2025-11-03 14:45:12.107 MediaFileHandler: Missing file 7557104c76ccdb76de8b1e6193cc71402da2361f489b3632beac792a.jpg
+2025-11-03 14:45:12.545 MediaFileHandler: Missing file 343c5dd2f711a92521e84b1660edc31069a7732663abb0e68b733f03.jpg
+2025-11-03 14:45:38.782 MediaFileHandler: Missing file ce515a1555d36f9d71230d70b62aadb84535ae84bf7c012be35e019f.jpg
+2025-11-03 14:45:40.142 MediaFileHandler: Missing file 9b465e496bfef2b5e077ffc1627adfdfca48836d126b4a4a6a0be234
+2025-11-03 14:45:52.127 MediaFileHandler: Missing file 7acf4484ca6362ed537ce71f21d057f351237db616d556cd3849cd6d.jpg
+2025-11-03 14:45:53.594 MediaFileHandler: Missing file 90f488282d5c73d340ba59b92188dd012831611726377523aa7da2f0.jpg
+2025-11-03 14:45:54.779 MediaFileHandler: Missing file 7acf4484ca6362ed537ce71f21d057f351237db616d556cd3849cd6d.jpg
+2025-11-03 14:46:11.473 MediaFileHandler: Missing file d6d0acbddfed32d7dd7fe58a92f8a22d163ffdc01fb214627345e267.jpg
+2025-11-03 14:52:22.286 MediaFileHandler: Missing file 4966bfe864cdba25b132267367a816a64d09a42fa44888e17059ed36.jpg
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+transform() is deprecated. Implement recv() instead.
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+[ WARN:21@8381.248] global cap.cpp:164 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(4.10.0) /io/opencv/modules/videoio/src/cap_images.cpp:300: error: (-215:Assertion failed) !_filename.empty() in function 'open'
+
+
+[ WARN:22@8387.515] global cap.cpp:164 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(4.10.0) /io/opencv/modules/videoio/src/cap_images.cpp:300: error: (-215:Assertion failed) !_filename.empty() in function 'open'
+
+
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(
+/home/ubuntu/myproject/edge_vision_project/edge_vision_project/app_show_tell.py:221: DeprecationWarning: The argument video_transformer_factory is deprecated. Use video_processor_factory instead.
+See https://github.com/whitphx/streamlit-webrtc#for-users-since-versions-020
+  webrtc_streamer(

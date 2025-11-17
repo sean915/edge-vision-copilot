@@ -1,0 +1,23 @@
+streamlit==1.39.0
+
+# Vision / ONNX / DL
+opencv-python==4.10.0.84
+onnxruntime==1.18.0
+numpy==1.26.4
+psutil==5.9.8
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Multi-Agent Chat System (LangChain + AI Tools)
+python-dotenv==1.0.1
+langchain-openai>=0.1.0
+langchain-core>=0.1.43
+langchain-community>=0.2.6
+
+# Web / News / YouTube Search Tools
+google-serper>=0.1.0
+youtube-search-python>=1.6.6
+pytz>=2024.1
+
+# Optional (metric performance, etc.)
+typing-extensions>=4.12.0

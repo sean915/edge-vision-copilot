@@ -1,0 +1,9 @@
+
+streamlit==1.39.0
+opencv-python==4.10.0.84
+onnxruntime==1.18.0
+numpy==1.26.4
+psutil==5.9.8
+gTTS==2.5.3
+python-dotenv==1.0.1
+openai==1.43.0

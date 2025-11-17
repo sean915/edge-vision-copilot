@@ -1,0 +1,6 @@
+--2025-11-03 05:51:45--  https://player.vimeo.com/external/383917848.sd.mp4?s=7b9dd2b3f5c38fdb815cd7a6e99cd6c7e80ccf52
+Resolving player.vimeo.com (player.vimeo.com)... 162.159.128.61, 162.159.138.60
+Connecting to player.vimeo.com (player.vimeo.com)|162.159.128.61|:443... connected.
+HTTP request sent, awaiting response... 403 Forbidden
+2025-11-03 05:51:45 ERROR 403: Forbidden.
+
